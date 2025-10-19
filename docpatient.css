@@ -1,0 +1,56 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f8f9fa;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.modal {
+   position: fixed;
+   top: 0; left: 0;
+   width: 100vw; height: 100vh;
+   background: rgba(0, 0, 0, 0.5);
+   display: flex; justify-content: center; align-items: center;
+   z-index: 9999;
+}
+
+.modal-content {
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+body.modal-open {
+  overflow: hidden;
+ }
+
+.btn-primary {
+  background-color:#79A6E4 ;  
+    border-color: #79A6E4;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #79A6E4 ;
+  border-color: #79A6E4;
+}
+
+.btn-cancel {
+  background-color:#e47676 ;  
+    border-color: #e47676;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background-color:#e47676 ;  
+    border-color: #e47676;
+  color: white;
+}
